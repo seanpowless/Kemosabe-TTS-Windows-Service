@@ -1,0 +1,26 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 9876,
+    "enable_cors": false,
+    "max_concurrent_requests": 4
+  },
+  "model": {
+    "name": "parakeet-v2-int8",
+    "path": "C:\\ProgramData\\HandySTT\\models\\parakeet-tdt-0.6b-v2-int8",
+    "load_on_startup": true
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "device": "default",
+    "vad_threshold": 0.5,
+    "silence_duration_ms": 1500
+  },
+  "logging": {
+    "level": "info",
+    "log_to_file": true,
+    "log_file": "C:\\ProgramData\\HandySTT\\logs\\handystt.log",
+    "log_to_event_log": true
+  }
+}
